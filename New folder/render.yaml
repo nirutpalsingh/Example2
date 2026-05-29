@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: chat-app
+    env: node
+    plan: starter
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: PORT
+        value: 3000
+    autoDeploy: true
+    branch: main
